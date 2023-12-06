@@ -23,7 +23,7 @@ You should print the path with `.\\cities-cif` at the end to be sure that you ar
 os.getcwd()
 ```
 
-# get data layers
+# Get data layers
 
 The package allows you to extract different data layers based on any input geopandas dataframe.
 You can find in this notebook, different examples of loading data layers using the city_metricx library: https://github.com/wri/cities-cif/blob/feature/tutorial_notebook_layers/notebooks/get_layers.ipynb
