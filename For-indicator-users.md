@@ -6,7 +6,9 @@
 - use git command and cd in this new directory
 - clone the github repos `git clone https://github.com/wri/cities-cif.git`
 
-2 - Create your notebook inside the package
+2 - set environment variables
+
+3 - Create your notebook inside the package
 - open jupyter notebook
 - navigate in directory to `./cities-cif/notebooks/`
 - create a new notebook in the 'notebooks' folder 
