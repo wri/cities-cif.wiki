@@ -10,14 +10,14 @@
 - open jupyter notebook
 - navigate in directory to `./cities-cif/notebooks/`
 - create a new notebook in the 'notebooks' folder 
-- update the working directory to `cities-cif`
+- update the working directory to `/cities-cif` using the following commands
 
 ```python 
 import os
 os.chdir('..')
 ```
 
-You should print the path with `.\\cities-cif` at the end to be sure that you are in the right directory
+To verify that you are in the right directory, print working directory using the following command. The directory should end with: `.\\cities-cif`
 
 ```python 
 os.getcwd()
