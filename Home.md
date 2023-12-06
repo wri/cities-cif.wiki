@@ -14,3 +14,14 @@ There are two modes for using this framework:
 - If you are an `indicator user` and you want either to extract a layer or calculate one of the implemented indicator for any GeoPandasDataframe you should explore this wiki space.
 - If you are an `indicator developer` and you want to contribute by extracting a new layer extraction or developing a new indicator, you should explore this wiki page.
 
+
+# Layers
+
+Every layer is defined as separate python class:
+
+| Layer name | class name | Layer metadata |
+| ---- | ---- | ---- | 
+| Tropical Tree Cover | `TreeCover()` | |
+| Tropical Tree Cover | `TreeCover()` | |
+
+
