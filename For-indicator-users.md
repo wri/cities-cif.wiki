@@ -37,6 +37,7 @@ from city_metrix.layers import TreeCover
 - Load the geometry of interest as a geopandas data frame. 
 
 ```python 
+import geopandas as gpd
 # load boundary
 boundary_path = 'https://cities-indicators.s3.eu-west-3.amazonaws.com/data/boundaries/boundary-BRA-Salvador-ADM4union.geojson'
 city_gdf = gpd.read_file(boundary_path, driver='GeoJSON')
