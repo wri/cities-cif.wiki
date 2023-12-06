@@ -13,8 +13,8 @@ The structure of the framework is following this logic:
 # Types of users
 
 There are two modes for using this framework:
-- If you are an `indicator user` and you want either to extract a layer or calculate one of the implemented indicator for any GeoPandasDataframe you should explore this wiki space.
-- If you are an `indicator developer` and you want to contribute by extracting a new layer extraction or developing a new indicator, you should explore this wiki page.
+- If you are an `indicator user` and you want either to extract a layer or calculate one of the implemented indicator for any GeoPandasDataframe you should explore this wiki space: https://github.com/wri/cities-cif/wiki/For-indicator-users
+- If you are an `indicator developer` and you want to contribute by extracting a new layer extraction or developing a new indicator, you should explore this wiki page: https://github.com/wri/cities-cif/wiki/For-indicators-developers
 
 
 # Layers
