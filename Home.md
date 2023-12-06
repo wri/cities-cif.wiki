@@ -19,9 +19,9 @@ There are two modes for using this framework:
 
 Every layer is defined as separate python class:
 
-| Layer name | class name | Layer metadata |
-| ---- | ---- | ---- | 
-| Tropical Tree Cover | `TreeCover()` | |
-| Tropical Tree Cover | `TreeCover()` | |
+| Layer name | class name | Parameters | Layer metadata |
+| ---- | ---- | ---- | ---- |
+| Tropical Tree Cover | `TreeCover()` | `min_tree_cover`: a threshold to use to filter the minimum percent of tree cover| |
+| High Land Surface Temeprature | `HighLandSurfaceTemperature()` | | |
 
 
