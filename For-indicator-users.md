@@ -62,7 +62,26 @@ city_TreeCover_50= TreeCover(min_tree_cover = 50).get_data(city_gdf.total_bounds
 city_TreeCover_50
 ```
 
+# Compute indicators
 
+## Calculate indicator for a region of interest
+
+City_metrix allows you to use our implemented indicators methods to calculate indicators for any geography.
+You just need to call the indicator function and specify your geodataframe as parameter. It will return the indicator value.
+You can add the indicator as a new field in your dataframe by specifying its name as showed in the example below :
+
+```python 
+city_gdf["idnicator_name"] = mean_tree_cover(city_gdf) 
+city_gdf
+```
+
+## calculate indicator for sub-regions
+
+If your geodataframe contains multiple geographies, for example different districts within one city, then the indicator function will calculate automatically indicator's values for every polygon and return the corresponding metrics in the same field
+
+## calculate indicator for multiple cities
+
+If you want to calculate an indicator over multiple geographies, it is better to loop over the different geographies to treat them separately and avoid having an error due to the geometry size. You find in this notebook example of calculating indicator over multiple cities: https://github.com/wri/cities-cif/blob/feature/tutorial_notebook_layers/notebooks/compute_indicators.ipynb
 
 
 
